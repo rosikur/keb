@@ -50,25 +50,28 @@ col_pins = ["PIN_5", "PIN_6", "PIN_7" , "PIN_8","PIN_9","PIN_10","PIN_11","PIN_1
 [layout]
 rows = 6
 cols = 15
-layers = 2
-keymap = [
-    [
-        ["Esc","_","F1","F2","F3","F4","_","F5","F6","F7","F8","F9","F10","F11","F12"],
-        ["Grv","1","2","3","4","5","6","7","8","9","0","mins","eql","bspc","_"],
-        ["Tab","Q","W","E","R","T","Y","U","I","O","P","LeftBracket","RightBracket","bsls","_"],
-        ["CapsLock","A","S","D","F","G","H","J","K","L","Scln","Quote","ent","_","ent"],
-        ["LShift","_","Z","X","C","V","B","N","M","comma","dot","slsh","RShift","Up","_"],
-        ["LCtrl","LGui","LAlt","_","_","_","spc","_","_","RAlt","MO(1)","RCtrl","Left","Down","Right"],
-    ],
-    [
-        ["_","_","mute","vold","volu","brid","_","briu","lpad","mctl","mnxt","mprv","mstp","mply","cpnl"],
-        ["_","_","_","_","_","_","_","_","_","_","_","_","_","del","_"],
-        ["_","_","_","_","_","_","_","_","_","_","_","_","_","_","_"],
-        ["_","_","_","_","_","_","_","_","_","_","_","_","_","_","_"],
-        ["_","_","_","_","_","_","_","_","_","_","_","_","_","_","_"],
-        ["_","_","_","_","_","_","_","_","_","_","_","_","_","_","_"],
-    ],
-]
-encoder_map = [
-  [["AudioVolUp", "AudioVolDown"]]
+
+[[layer]]
+name = "base"
+keys = """
+Esc _ F1 F2 F3 F4 _ F5 F6 F7 F8 F9 F10 F11 F12
+Grv 1 2 3 4 5 6 7 8 9 0 mins eql bspc _
+Tab Q W E R T Y U I O P LeftBracket RightBracket bsls _
+CapsLock A S D F G H J K L Scln Quote ent _ ent
+LShift _ Z X C V B N M comma dot slsh RShift Up _
+LCtrl LGui LAlt _ _ _ spc _ _ RAlt MO(1) RCtrl Left Down Right
+"""
+encoders = [["AudioVolUp", "AudioVolDown"]]
+
+[[layer]]
+name = "fn"
+keys = """
+_ _ mute vold volu brid _ briu lpad mctl mnxt mprv mstp mply cpnl
+_ _ _ _ _ _ _ _ _ _ _ _ _ del _
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+"""
+encoders = [["_", "_"]]
 ]
