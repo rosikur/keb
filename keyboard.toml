@@ -32,7 +32,7 @@ phase = "resolution"
 #
 # For example — in the ALPS EC11E series (https://tech.alpsalpine.com/cms.media/product_catalog_ec_01_ec11e_en_611f078659.pdf):
 #   detent = 30, pulse = 15 → resolution = (15 × 4) / 30 = 2
-resolution = 2
+resolution = 4
 
 
 
